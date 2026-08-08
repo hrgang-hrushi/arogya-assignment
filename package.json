@@ -1,0 +1,15 @@
+{
+  "name": "arogya-spam-platform-root",
+  "version": "1.0.0",
+  "description": "Arogya Exit Assignment - Spam Call Reporting & Categorization Platform",
+  "author": "Arogya Engineer",
+  "private": true,
+  "scripts": {
+    "db:seed": "psql -U postgres -d postgres -f database/schema.sql && psql -U postgres -d postgres -f database/seed.sql",
+    "start:backend": "cd backend && npm run start:dev",
+    "start:frontend": "cd frontend && npm run dev",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "cd backend && npm run test"
+  }
+}
